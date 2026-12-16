@@ -16,8 +16,7 @@ I built **[WingmanPM](https://wingman.pm/)** to help product teams spot recurrin
 
 **[WingmanPM Product Designer](https://github.com/Qewler/wingmanpm-product-designer)** helps coding agents review a design, change the interface and check the result in a browser. It works with Codex, Claude Code and Cursor.
 
-<details>
-<summary><strong>10 more projects</strong></summary>
+### 10 more projects
 
 #### AI products
 
@@ -35,7 +34,30 @@ I built **[WingmanPM](https://wingman.pm/)** to help product teams spot recurrin
 - **[Chemmio](https://chemmio.com/)** presents liquid chemical transport services across Europe.
 - **[Wetelecom](https://wetelecom.eu/)** showcases antenna installation and maintenance work across Europe.
 
-</details>
+<p align="center">
+  <a href="https://llmgaps.com/"><img src="./assets/gallery/llm-gaps.svg" width="49%" alt="LLM Gaps"></a>
+  <a href="https://cuspilot.com/"><img src="./assets/gallery/cuspilot.svg" width="49%" alt="CusPilot"></a>
+</p>
+
+<p align="center">
+  <a href="https://tfc.agenticforce.io/"><img src="./assets/gallery/first-choice.svg" width="49%" alt="The First Choice"></a>
+  <a href="https://digitalemployee.tech/"><img src="./assets/gallery/digital-employee.svg" width="49%" alt="Digital Employee"></a>
+</p>
+
+<p align="center">
+  <a href="https://cv.agenticforce.io/"><img src="./assets/gallery/employee-cvs.svg" width="49%" alt="Digital Employee CVs"></a>
+  <a href="https://tiffi.eu/"><img src="./assets/gallery/tiffi.svg" width="49%" alt="Tiffi Dziś"></a>
+</p>
+
+<p align="center">
+  <a href="https://xbsapps.com/"><img src="./assets/gallery/xbs.svg" width="49%" alt="XBS Billing"></a>
+  <a href="https://citidbfo.eu/"><img src="./assets/gallery/citi.svg" width="49%" alt="CitiDBFO"></a>
+</p>
+
+<p align="center">
+  <a href="https://chemmio.com/"><img src="./assets/gallery/chemmio.svg" width="49%" alt="Chemmio"></a>
+  <a href="https://wetelecom.eu/"><img src="./assets/gallery/wetelecom.svg" width="49%" alt="Wetelecom"></a>
+</p>
 
 ---
 
