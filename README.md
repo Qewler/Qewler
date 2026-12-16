@@ -8,15 +8,9 @@ I build AI products that help people get work done. My work connects product thi
 
 Creator of **[WingmanPM](https://wingman.pm/)** · Co-founder of **[AgenticForce](https://agenticforce.io/)** · GenAI product manager at **PwC**.
 
-Based in Warsaw. Here on GitHub as **Qewler**. Most of my code lives in private repos, so this page is the map of what's live.
+Based in Warsaw. Here on GitHub as **Qewler**. Most of my code lives in private repos, so here's what's live.
 
 [Explore WingmanPM](https://wingman.pm/) &nbsp; / &nbsp; [Visit AgenticForce](https://agenticforce.io/) &nbsp; / &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/juliuszm/)
-
-## The map
-
-<p align="center">
-  <img src="./assets/map.jpg" alt="Map of projects in three tracks. Products: WingmanPM, LLM Gaps, CusPilot, The First Choice, WingmanPM Product Designer. AgenticForce: AgenticForce, Digital Employee, Digital Employee CVs. Industry builds: Tiffi Dziś, XBS Billing, CitiDBFO, Chemmio, Wetelecom." width="100%" />
-</p>
 
 ## Flagship
 
