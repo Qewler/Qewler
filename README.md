@@ -21,11 +21,11 @@ Based in Warsaw. Here on GitHub as **Qewler**. Most of my code lives in private 
 ## Products
 
 <p align="center">
-  <a href="https://llmgaps.com/"><img src="./assets/projects/llmgaps.jpg" alt="LLM Gaps — does AI see your brand? See when AI recommends a competitor instead of you, find the sources behind those answers and fix your site for AI search." width="49%" /></a>
+  <a href="https://llmgaps.com/"><img src="./assets/projects/llmgaps-landing.jpg" alt="LLM Gaps — does AI see your brand? See when AI recommends a competitor instead of you, find the sources behind those answers and fix your site for AI search." width="49%" /></a>
   <a href="https://cuspilot.com/"><img src="./assets/projects/cuspilot.jpg" alt="CusPilot — customer support for ecommerce. One inbox for Shopify, Gmail, Allegro, Amazon and Instagram. AI drafts, people approve." width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://tfc.agenticforce.io/"><img src="./assets/projects/tfc.jpg" alt="The First Choice — maps 192 buying situations in a category and shows which ones your brand wins and which go to rivals." width="49%" /></a>
+  <a href="https://tfc.agenticforce.io/"><img src="./assets/projects/tfc-landing.jpg" alt="The First Choice — maps 192 buying situations in a category and shows which ones your brand wins and which go to rivals." width="49%" /></a>
   <a href="https://github.com/Qewler/wingmanpm-product-designer"><img src="./assets/projects/designer.jpg" alt="WingmanPM Product Designer — an open-source design skill for coding agents." width="49%" /></a>
 </p>
 
