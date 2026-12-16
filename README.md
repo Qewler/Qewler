@@ -21,7 +21,7 @@ Based in Warsaw. Here on GitHub as **Qewler**. Most of my code lives in private 
 ## Products
 
 <p align="center">
-  <a href="https://llmgaps.com/"><img src="./assets/projects/llmgaps.jpg" alt="LLM Gaps — audits sites and repos for AI search, tracks brand visibility in AI assistants and ships the fixes as pull requests." width="49%" /></a>
+  <a href="https://llmgaps.com/"><img src="./assets/projects/llmgaps.jpg" alt="LLM Gaps — does AI see your brand? See when AI recommends a competitor instead of you, find the sources behind those answers and fix your site for AI search." width="49%" /></a>
   <a href="https://cuspilot.com/"><img src="./assets/projects/cuspilot.jpg" alt="CusPilot — customer support for ecommerce. One inbox for Shopify, Gmail, Allegro, Amazon and Instagram. AI drafts, people approve." width="49%" /></a>
 </p>
 <p align="center">
@@ -54,7 +54,7 @@ Based in Warsaw. Here on GitHub as **Qewler**. Most of my code lives in private 
 | # | Project | What it is | Link |
 |---|---|---|---|
 | 01 | WingmanPM | AI-assisted product management, from feedback to shipped feature | [wingman.pm](https://wingman.pm/) |
-| 02 | LLM Gaps | AI search readiness audits, brand visibility in AI assistants, fixes as PRs | [llmgaps.com](https://llmgaps.com/) |
+| 02 | LLM Gaps | See when AI recommends a competitor instead of you, and what to fix | [llmgaps.com](https://llmgaps.com/) |
 | 03 | CusPilot | AI customer support inbox for ecommerce | [cuspilot.com](https://cuspilot.com/) |
 | 04 | The First Choice | Who wins each buying moment in a category | [tfc.agenticforce.io](https://tfc.agenticforce.io/) |
 | 05 | WingmanPM Product Designer | Open-source design skill for coding agents | [GitHub](https://github.com/Qewler/wingmanpm-product-designer) |
